@@ -1,5 +1,9 @@
 # VerilogEval Overview
 
+> **This repository** is based on [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval)
+> (MIT License) and adds a way to run the benchmark against models served by
+> Ollama. See [README_LOCAL.md](README_LOCAL.md).
+
 This is an evaluation harness for the VerilogEval problem solving dataset originally described in the paper "[VerilogEval: Evaluating Large Language Models for Verilog Code Generation](https://arxiv.org/abs/2309.07544)," published in 2023. In August 2024, this repository was revised to cover specification-to-RTL tasks in addition to the original code completion task, add in-context learning examples to prompts, and categorize common iverilog failures. Please see the related apaper "[Revisiting VerilogEval: Newer LLMs, In-Context Learning, and Specification-to-RTL Tasks](https://arxiv.org/abs/2408.11053)," published in 2024.
 
 **If you would like to benchmark against the original VerilogEval 1.0 harness, please checkout Git branch "release/1.0.0" which has been kept to preserve this original benchmark. Otherwise, the main branch can be used for the improved harness.**
